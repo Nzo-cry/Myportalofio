@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio - RENZO CARLOS</title>
+
+  <!-- Fuente Poppins desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Enlace al archivo de estilos externo -->
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <h1>RENZO CARLOS</h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>¡Hola! Soy RENZO CARLOS</h2>
+    <p>Estudiante universitario, con altas espectativas y oportunidades en mi carrera.</p>
+  </section>
+
+  <section id="sobre-mi" class="mostrar">
+    <h2>Sobre mí</h2>
+    <div class="perfil">
+      <img src="img/nzo.jpg" alt="Foto de RENZO CARLOS" class="foto-perfil" />
+      <div class="descripcion">
+        <p>¡Hola! Soy <strong>RENZO CARLOS</strong> Estudiante universitario de la carrera de ingeniera de sistemas e informatica en la universidad continenetal</p>
+        <p>Actualmente cursando el tercer ciclo de mi carrera, tengo grandes espectativas frente a este nuevo semestre. Soy una persona creativa, ambiciosa y con mucha determinación</p>
+      </div>
+    </div>
+  </section>
+  
+
+  <section id="proyectos">
+    <h2>Estos son mis proyectos que realice . . .</h2>
+    <div class="proyecto">
+      <img src="img/IMAGENWOLVES.png" alt="Captura del Proyecto 1" />
+      <h3>Pagina Web informativa</h3>
+      <p>Estructura simple, pero llamativa de una empresa dedicada a la venta de equipos electrónicos</p>
+      <a href="https://version-final-de-la-pagina-web-wolves.vercel.app/" target="_blank">Visitalo!     </a>
+      <a href="https://github.com/ROD-OSC-DR/wolves-informatic-final" target="_blank">Descarga el codigo Fuente</a>
+    </div>
+    <div class="proyecto">
+      <img src="img/IMAGENESJUEGO.png" alt="Captura del Proyecto 2" />
+      <h3>Videojuego retro</h3>
+      <p>Un videojuego basico con un estilo retro-futurista hecho en Unity</p>
+      <a href="https://battle-space-game-final.vercel.app/" target="_blank">Visitalo!     </a>
+      <a href="https://github.com/ROD-OSC-DR/Battle-Space-GAME-FINAL" target="_blank">Descarga el código Fuente</a>
+    </div>
+  </section>
+
+  <section id="habilidades">  
+    <h2>Habilidades</h2>
+    <ul class="habilidades">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Java</li>
+      <li>GitHub</li>
+      <li>Python</li>
+      <li>Java</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contactame!</h2>
+    <form id="formulario-contacto">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required />
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CARLOS CAMPOS RENZO. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Enlace al archivo JS externo -->
+  <script src="script.js"></script>
+</body>
+
+</html>
